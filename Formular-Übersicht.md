@@ -19,3 +19,6 @@ Wird nur angezeigt, wenn „KI aktivieren“ in den Einstellungen aktiv ist:
 - Checkbox: „Texte automatisch verbessern“
 - Stilgruppe auswählen
 - Optional: Textauszug automatisch generieren
+
+---
+➡️ **Weiter: [KI-Funktionen](./KI-Funktionen)**
