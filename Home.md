@@ -27,6 +27,6 @@ Dieses Plugin ermöglicht es registrierten Benutzer:innen, Beiträge über ein b
 - [Entwicklung & Roadmap](Entwicklung)
 ---
 
-➡️ **Weiter: [Frontend-Formular](./Frontend-Formular)**
+➡️ **Weiter: [Installation & Einrichtung](Installation)**
 
 📌 **GitHub-Repository**: [jan-erbert/ai-beitragseinreichung](https://github.com/jan-erbert/ai-beitragseinreichung)
