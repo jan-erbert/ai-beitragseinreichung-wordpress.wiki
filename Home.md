@@ -17,7 +17,7 @@ Dieses Plugin ermöglicht es registrierten Benutzer:innen, Beiträge über ein b
 ## 📚 Inhaltsverzeichnis
 
 - [Installation & Einrichtung](Installation)
-- [Frontend-Formular](Frontend-Formular)
+- [Formular-Übersicht](Formular-Übersicht)
 - [KI-Funktionen](KI-Funktionen)
 - [Einstellungen im Backend](Einstellungen)
 - [Benutzerrechte & Rollen](Benutzerrechte)
@@ -26,5 +26,7 @@ Dieses Plugin ermöglicht es registrierten Benutzer:innen, Beiträge über ein b
 - [Protokoll & Fehlersuche](Protokoll)
 - [Entwicklung & Roadmap](Entwicklung)
 ---
+
+➡️ **Weiter: [Frontend-Formular](./Frontend-Formular)**
 
 📌 **GitHub-Repository**: [jan-erbert/ai-beitragseinreichung](https://github.com/jan-erbert/ai-beitragseinreichung)
