@@ -30,3 +30,6 @@ Um die KI-Funktionen nutzen zu können, muss ein gültiger **OpenAI API-Key** hi
 
 > 🔒 **Sicherheitshinweis:**  
 > Dein API-Key ist sensibel und sollte niemals öffentlich gemacht oder unverschlüsselt gespeichert werden. Trage ihn idealerweise in der `wp-config.php` ein, um ihn sicher vor unberechtigtem Zugriff zu schützen.
+
+---
+➡️ **Weiter: [Benutzerrechte & Rollen](Benutzerrechte-und-Rollen)**
