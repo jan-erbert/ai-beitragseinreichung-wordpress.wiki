@@ -80,4 +80,4 @@ Weitere Optionen erscheinen dann automatisch:
 
 ---
 
-➡️ **Weiter: [Einstellungen im Backend](./Einstellungen-im-Backend)**
+➡️ **Weiter: [Einstellungen im Backend](Einstellungen)**
