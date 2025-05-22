@@ -114,3 +114,6 @@ Beispiel:
   ['label' => 'Humorvoll', 'stil' => 'locker, witzig, unterhaltsam']
 ]
 ´´´ 
+
+---
+➡️ **Weiter: [Einen Beitrag einreichen](Einen-Beitrag-einreichen)**
