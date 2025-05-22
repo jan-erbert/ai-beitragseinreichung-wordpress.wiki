@@ -1,4 +1,4 @@
-# 📝 Frontend-Formular
+# 📝 Formular Übersicht
 
 Benutzer mit ausreichender Berechtigung (`submit_posts`) können über das Formular neue Beiträge einreichen.
 
