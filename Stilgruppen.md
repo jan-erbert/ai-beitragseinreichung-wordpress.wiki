@@ -113,7 +113,8 @@ Beispiel:
   ['label' => 'Sachlich', 'stil' => 'neutral, informativ, professionell'],
   ['label' => 'Humorvoll', 'stil' => 'locker, witzig, unterhaltsam']
 ]
-´´´ 
+``` 
 
 ---
+
 ➡️ **Weiter: [Einen Beitrag einreichen](Einen-Beitrag-einreichen)**
