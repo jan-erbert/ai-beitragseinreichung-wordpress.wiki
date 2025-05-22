@@ -21,3 +21,6 @@
 ## Aktualisierungen
 
 Das Plugin kann automatisch über GitHub aktualisiert werden, sofern der „Git Updater“ (Freemius-Version) installiert ist.
+
+---
+➡️ **Weiter: [Formular-Übersicht](Formular-Übersicht)**
