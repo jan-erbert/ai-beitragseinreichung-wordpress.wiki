@@ -22,7 +22,7 @@ Dieses Plugin ermöglicht es registrierten Benutzer:innen, Beiträge über ein b
 - [Einstellungen im Backend](Einstellungen)
 - [Benutzerrechte & Rollen](Benutzerrechte)
 - [Stilgruppen verwalten](Stilgruppen)
-- [Einen Beitrag einreichen](Beitrag-einreichen-mit-KI‐Optimierung)
+- [Einen Beitrag einreichen](Beitrag-einreichen)
 - [Protokoll & Fehlersuche](Protokoll)
 - [Entwicklung & Roadmap](Entwicklung)
 ---
