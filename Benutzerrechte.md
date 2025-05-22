@@ -53,4 +53,4 @@ $role->add_cap( 'beitragseinreichung_settings' );
 ```
 
 ---
-➡️ **Weiter: [Stilgruppen verwalten](./Stilgruppen-verwalten)**
+➡️ **Weiter: [Stilgruppen verwalten](Stilgruppen)**
