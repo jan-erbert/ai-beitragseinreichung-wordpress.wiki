@@ -117,4 +117,4 @@ Beispiel:
 
 ---
 
-➡️ **Weiter: [Einen Beitrag einreichen](Einen-Beitrag-einreichen)**
+➡️ **Weiter: [Einen Beitrag einreichen](Beitrag-einreichen-mit-KI‐Optimierung)**
