@@ -113,5 +113,6 @@ Nicht veröffentlichte Beiträge findest du alternativ in deinem WordPress Backe
 - Der API-Verbindungsstatus kann unter **Einstellungen → KI** überprüft werden.
 
 ---
+Weiter: [📋 Protokoll & Fehlersuche](Protokoll)
 
 > 🔄 Zurück zur [Startseite des Wikis](Home)
