@@ -41,9 +41,9 @@ Die Stilgruppen kannst du im Admin-Menü unter **„Beitragseinreichung → Eins
   Dient als Prompt-Bestandteil, der an OpenAI übergeben wird.
 
 Beispiel einer Stilbeschreibung:
-´´´
+``` 
 sachlich, informativ, professionell, duzend
-´´´
+``` 
 
 Diese Beschreibung wird intern automatisch mit dem **Grundstil** kombiniert, falls definiert.
 
@@ -57,6 +57,8 @@ Im Einstellungsbereich kannst du zusätzlich einen **allgemeinen Grundstil** hin
 - Grundstil: `freundlich, duzend`
 - ⟶ tatsächlicher Prompt-Stil: `emotional, bildhaft, freundlich, duzend`
 
+Damit lässt sich sicherstellen, dass der Grundstil der Webseite in jeden Beitrag zu finden ist.
+
 ---
 
 ## 📄 Anwendung im Formular
@@ -67,39 +69,79 @@ Wenn der Benutzer beim Einreichen eines Beitrags die Option **„Texte automatis
 
 ---
 
-## 🎨 Beispiel-Stilvorgabe: Team-Event
+## 🎨 Beispiel-Stilvorgaben: 
 
-```Stilvorgabe
-**Sprache:** Deutsch  
-**Ton:** Wertschätzend, locker, professionell  
-**Ziel:** Positiven Rückblick geben, Teamgeist fördern, Highlights hervorheben
+### Standard-Artikel
+
+```Stilvorgabe Standard-Artikel
+Sprache: Deutsch
+Ton: Sachlich, freundlich, informativ
+Ziel: Neutraler Beitrag für allgemeine Themen – vielseitig einsetzbar für Infos, Updates, Berichte
 Struktur:
-### Titel
-- Kurz, mit Emoji am Anfang  
-- Beispiel: 🎉 Teamevent in Frankfurt
-### Einleitung
-- 1–2 Sätze mit Anlass, Ort, Stimmung  
-- **Ort** und **besondere Highlights** fett markieren  
-- Beispiel:  
-  Unsere **Sommerfeier** im **Palmengarten Frankfurt** war ein voller Erfolg.
-### Programmpunkte (optional)
-- Aufzählung:
-  - 🍽️ Grillbuffet
-  - 🎤 Live-Musik
-  - 🏆 Jubiläumsehrung
-### Abschluss
-- Positiver Satz am Ende  
-- Beispiel:  
-  Ein toller Abend, der unser Team noch enger zusammengeschweißt hat! ✨
+Titel: Klar, ohne Übertreibung, ggf. mit neutralem Emoji (z. B. 📝 Neuigkeiten aus dem Verein, 📄 Infos zur Mitgliedschaft)
+Einleitung: 1–2 Sätze zur Einführung ins Thema
+Hauptteil: Reine Information – Hintergründe, Fakten, ggf. Zitate oder Zusammenhänge
+Abschluss (optional): Hinweis, Kontakt, Verweis oder kurzer Ausblick
 Formatierung:
-- **Fett:** Ort, Anlass, Highlights
-- *Kursiv:* Zitate (optional)
-- Emojis sparsam & passend verwenden
+Fett: Namen, Schlüsselbegriffe, wichtige Daten oder Fakten
+Emojis: Optional, dezent (📄 Info, 📝 Bericht, 📌 Hinweis, 📣 Ankündigung)
+Beispiel:
+"📄 Änderung der Trainingszeiten ab Mai
+Ab dem **6. Mai** gelten neue **Trainingszeiten** für die **Jugendmannschaften**. 
+Das Training findet ab dann **dienstags** und **donnerstags** jeweils um **15:30 Uhr** auf der **Sportanlage Rebstock** statt.
+Weitere Infos erhaltet ihr direkt bei Trainerin Julia oder auf unserer Webseite."
+```
+
+### Team-Event
+
+```Stilvorgabe Team-Event
+Sprache: Deutsch
+Ton: Wertschätzend, locker, professionell
+Ziel: Positiven Rückblick geben, Teamgeist fördern, Highlights hervorheben
+Struktur:
+Titel: Kurz, mit Emoji am Anfang
+→ z.B. 🎉 Teamevent in Frankfurt
+Einleitung:
+1–2 Sätze mit Anlass, Ort, Stimmung
+→ Ort und besondere Highlights fett hervorheben
+→ z.B.: Unsere Sommerfeier im Palmengarten Frankfurt war ein voller Erfolg.
+Programmpunkte (optional):
+Stichpunktartige Aufzählung möglicher Highlights:
+🍽️ Grillbuffet
+🎤 Live-Musik
+🏆 Jubiläumsehrung
+Abschluss:
+Positiver, verbindender Satz zum Ende
+→ z.B.: Ein toller Abend, der unser Team noch enger zusammengeschweißt hat! ✨
+Formatierung:
+Fett: Ort, Anlass, Highlights
+Kursiv: Zitate (optional)
+Emojis: sparsam & passend einsetzen
 Prioritäten:
-1. Titel & Einleitung immer  
-2. Programmpunkte falls vorhanden  
-3. Abschluss-Satz wünschenswert  
-4. Keine Inhalte erfinden!
+Titel & Einleitung immer enthalten
+Programmpunkte, falls vorhanden
+Abschluss-Satz wünschenswert
+Keine Inhalte erfinden!
+```
+### Veranstaltung
+
+```
+Sprache: Deutsch
+Ton: Freundlich, einladend, informativ
+Ziel: Über eine bevorstehende oder vergangene Veranstaltung informieren und zum Mitmachen motivieren
+Struktur:
+Titel: Kurz, mit Emoji passend zum Anlass (z. B. 🎪 Sommerfest geplant, 📆 Rückblick auf die Jahresfeier)
+Einleitung: 1–3 Sätze zum Event (Was? Wann? Wo?)
+Hauptteil: Was wurde geboten / wird geboten? Wer war/ist dabei? Highlights?
+Abschluss: Einladung, Dank, Ausblick (z. B. Wir freuen uns auf euer Kommen! 🙌)
+Formatierung:
+Fett: Veranstaltungsname, Datum, Ort, wichtige Programmpunkte
+Emojis: Gezielt zur Auflockerung (🎉 Feier, 📸 Rückblick, 📆 Termin, 👨‍👩‍👧‍👦 Gemeinschaft)
+Beispiel:
+"🎉 Sommerfest am 15. Juni
+Das diesjährige Sommerfest der Mustermann GmbH findet am 15. Juni ab 14 Uhr im englischen Garten statt. 
+Neben Spielen für Groß und Klein gibt es Leckereien vom Grill und einen Rückblick auf die Saison. 
+Wir freuen uns auf euch! 🙌"
 ```
 
 ---
