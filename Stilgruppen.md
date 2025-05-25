@@ -40,6 +40,10 @@ Die Stilgruppen kannst du im Admin-Menü unter **„Beitragseinreichung → Eins
 - **Stilbeschreibung**  
   Dient als Prompt-Bestandteil, der an OpenAI übergeben wird.
 
+- **Ziel (optional)**  
+  Ein kurzer erklärender Hinweis, *wozu* die Stilgruppe gedacht ist (z. B. „Für Informationen innerhalb der Organisation“ oder „Einladungen zu sportlichen Events“).  
+  → Wird im Formular als Tooltip angezeigt, ist aber für die KI-Optimierung unrelevant.
+
 Beispiel einer Stilbeschreibung:
 ``` 
 sachlich, informativ, professionell, duzend
