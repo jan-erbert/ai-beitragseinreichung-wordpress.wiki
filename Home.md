@@ -2,7 +2,7 @@
 
 Willkommen im offiziellen Wiki des WordPress-Plugins **AI Beitragseinreichung**!
 
-Dieses Plugin ermöglicht es registrierten Benutzer:innen, Beiträge über ein benutzerfreundliches Frontend-Formular einzureichen – optional unterstützt durch Künstliche Intelligenz (z. B. OpenAI). Moderation, Stilprüfung und automatische Textverbesserung inklusive!
+Dieses Plugin ermöglicht es registrierten Benutzern, Beiträge über ein benutzerfreundliches Frontend-Formular einzureichen – optional unterstützt durch Künstliche Intelligenz (z. B. OpenAI). Moderation, Stilprüfung und automatische Textverbesserung inklusive!
 
 ## 🔍 Überblick
 
