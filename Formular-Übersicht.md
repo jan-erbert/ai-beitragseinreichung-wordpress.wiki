@@ -1,24 +1,72 @@
-# 📝 Übersicht
+# 📝 Formular-Übersicht
 
-Benutzer mit ausreichender Berechtigung (`submit_posts`) können über das Formular neue Beiträge einreichen.
+Das Einreichungsformular befindet sich im WordPress-Backend. Es ist für Nutzer sichtbar, die die Capability `beitragseinreichung_submit` besitzen.
+
+---
 
 ## Felder im Formular
 
-- Titel
-- Inhalt (mit Markdown-Unterstützung)
-- Kategorie (Dropdown)
-- Tags (Kommasepariert)
-- Beitragsbild
-- Galerie (Mehrere Bilder)
-- Textauszug (optional, manuell oder KI-generiert)
+| Feld | Beschreibung |
+|------|--------------|
+| **Titel** | Arbeitstitel des Beitrags. Mit KI wird der Titel stilistisch verbessert, bleibt aber nahe an der Nutzereingabe. |
+| **Inhalt** | Haupttext des Beitrags. Einfache Markdown-Formatierungen wie `**fett**` werden später sauber umgesetzt. |
+| **Textauszug** | Optionaler Kurztext für Übersichten. Kann manuell eingetragen oder per KI erzeugt werden. |
+| **Schlagwörter** | Werden als Kacheln erfasst. Doppelte Schlagwörter werden vermieden. |
+| **Kategorie** | Auswahl aus den vorhandenen WordPress-Kategorien. |
+| **Beitragsbild** | Optionales Hauptbild des Beitrags. |
+| **Zusätzliche Bilder** | Optional mehrere Bilder, die im Beitrag als Galerie bzw. Slider erscheinen. |
+
+---
+
+## Schlagwörter
+
+Schlagwörter werden nicht mehr als einfache kommaseparierte Textzeile gepflegt, sondern als Kacheln.
+
+- Neue Schlagwörter werden per Enter oder Komma hinzugefügt.
+- Doppelte Schlagwörter werden automatisch verhindert.
+- Das aktuelle Jahr kann über die Einstellungen automatisch vorgeschlagen werden.
+- Bei aktiver KI-Schlagwortoption werden Schlagwörter im KI-Bereich angezeigt und von der KI vorgeschlagen.
+- Häufig verwendete Schlagwörter können der KI als Orientierung dienen.
+
+---
 
 ## KI-Bereich
 
-Wird nur angezeigt, wenn „KI aktivieren“ in den Einstellungen aktiv ist:
+Der KI-Bereich erscheint nur, wenn die KI in den Einstellungen aktiviert ist.
 
-- Checkbox: „Texte automatisch verbessern“
-- Stilgruppe auswählen
-- Optional: Textauszug automatisch generieren
+Dort kann der Nutzer:
+
+- **Texte automatisch verbessern** aktivieren
+- eine Stilgruppe auswählen
+- zusätzliche Hinweise für die KI eintragen
+- den Textauszug automatisch erstellen lassen
+- bei aktivierter KI-Schlagwortoption Schlagwörter durch die KI vorschlagen lassen
+
+Wenn KI-Schlagwörter aktiv sind, werden eigene Schlagwort-Eingaben im KI-Modus gesperrt. Die Schlagwörter werden dann über die Vorschau erzeugt.
 
 ---
-➡️ **Weiter: [KI-Funktionen](./KI-Funktionen)**
+
+## Vorschau
+
+Vor dem finalen Speichern kann eine Vorschau erstellt werden.
+
+Die Vorschau zeigt:
+
+- finalen Titel
+- formatierten Beitragstext
+- Textauszug
+- Kategorie und Schlagwörter
+- Beitragsbild
+- Zusatzbilder
+
+In der Vorschau kann zusätzlich ein Änderungswunsch an die KI eingegeben werden, zum Beispiel:
+
+```text
+Bitte etwas kürzer und freundlicher formulieren.
+```
+
+Wenn der Beitrag ohne Vorschau direkt eingereicht wird, weist das Plugin deutlich darauf hin. Bei aktiver KI erscheint der Hinweis zu möglichen KI-Fehlern nur in diesem direkten Ablauf ohne vorherige Vorschau.
+
+---
+
+➡️ **Weiter: [Einen Beitrag einreichen](Beitrag-einreichen)**
