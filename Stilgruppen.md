@@ -163,4 +163,4 @@ Beispiel:
 
 ---
 
-➡️ **Weiter: [Einen Beitrag einreichen](Beitrag-einreichen)**
+➡️ **Weiter: [Benutzerrechte & Rollen](Benutzerrechte)**
