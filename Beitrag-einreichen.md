@@ -1,78 +1,129 @@
-# 🧠 Beitrag einreichen mit KI-Optimierung
+# 🧠 Beitrag einreichen
 
-
-Diese Schritt-für-Schritt-Anleitung zeigt dir, wie du im WordPress-Backend erfolgreich einen Beitrag mit Bild, Kategorie und optionaler KI-Optimierung einreichst.
-
-
-
-## Voraussetzungen
-
-- Du hast Zugriff auf das WordPress-Backend.
-- Der Administrator hat den OpenAI API-Key eingerichtet.
-- Die KI-Funktion ist aktiviert.
-- Du hast die Berechtigung `beitragseinreichung_submit` vom Administrator zugewiesen bekommen.
+Diese Anleitung beschreibt den normalen Ablauf für Nutzer, die einen Beitrag über das Plugin einreichen.
 
 ---
 
-## 📄 Schritt 1: Formular aufrufen
+## 1. Formular öffnen
 
-1. Melde dich im WordPress-Backend an.
-2. Klicke im linken Menü auf **„Beitrag einreichen“**.
+1. Im WordPress-Backend anmelden.
+2. Den Menüpunkt **AI Beitragseinreichung** öffnen.
+3. Das Formular **Beitrag einreichen** aufrufen.
 
-   ![image](https://github.com/user-attachments/assets/ec202852-0c0b-4768-a510-2eddd107aa66)
+![image](https://github.com/user-attachments/assets/ec202852-0c0b-4768-a510-2eddd107aa66)
 
-3. Das Einreichungsformular wird angezeigt.
----
-
-## 📝 Schritt 2: Beitrag ausfüllen
-
-Fülle die folgenden Felder aus:
-
-- **Titel** – z. B.: `Spannende Events in Ingelheim und Umgebung`
-- **Inhalt** – Der Haupttext deines Beitrags
-- **Schlagwörter** – z. B.: `Weinberg, Ingelheim, 2025`
-- **Kategorie** – Wähle eine passende Kategorie aus
-- **Beitragsbild** – Lade ein Bild hoch oder wähle ein bestehendes
-- **Zusätzliche Bilder** – Optional: Galerie-Bilder zum Beitrag (Werden dem Beitrag angehangen)
+Voraussetzung ist die Berechtigung `beitragseinreichung_submit`.
 
 ---
 
-## 🤖 Schritt 3: KI aktivieren
+## 2. Beitrag vorbereiten
 
-1. Aktiviere die Checkbox **„Texte automatisch verbessern“**.
-   
+Fülle mindestens aus:
+
+- Titel
+- Inhalt
+- Kategorie
+- Schlagwörter
+
+Optional:
+
+- Textauszug
+- Beitragsbild
+- zusätzliche Bilder
+- KI-Verbesserung
+
+---
+
+## 3. Schlagwörter erfassen
+
+Ohne KI-Schlagwörter werden Tags direkt als Kacheln eingegeben.
+
+So funktioniert es:
+
+1. Schlagwort eintippen.
+2. Enter oder Komma drücken.
+3. Das Schlagwort erscheint als Kachel.
+4. Über das X kann eine Kachel entfernt werden.
+
+Doppelte Schlagwörter werden automatisch vermieden.
+
+Wenn KI-Schlagwörter aktiv sind und die KI-Verbesserung eingeschaltet wird, wandert der Schlagwortbereich in den KI-Kasten. Eigene Eingaben sind dann gesperrt und die KI schlägt die Tags in der Vorschau vor.
+
+---
+
+## 4. KI optional aktivieren
+
+Wenn die KI in den Einstellungen aktiv ist, kann der Nutzer **Texte automatisch verbessern** auswählen.
+
 ![Unbenannt](https://github.com/user-attachments/assets/494460f1-f08b-47c4-bee8-1e2a13f7b2b6)
 
-2. Wähle eine [zuvor angelegte **Stilgruppe**](Stilgruppen), z. B. `Berichterstattung`. 
-3. Optional: Gib der KI **Hinweise** wie z. B. `Bitte locker und journalistisch formulieren` (ergänzend zu Stilgruppe und Grundstil).
-4. Optional: Aktiviere **„Textauszug automatisch generieren“** oder trage einen Auszug manuell ein.
+Dann erscheinen:
+
+- Stilgruppen-Auswahl
+- optionales Hinweisfeld
+- optional automatische Erstellung des Textauszugs
+- bei aktivierter Einstellung: KI-Schlagwörter
+
+Beispiel für einen zusätzlichen Hinweis:
+
+```text
+Bitte etwas kürzer schreiben und den Ort stärker hervorheben.
+```
 
 ---
 
-## ✅ Schritt 4: Beitrag einreichen
+## 5. Vorschau erstellen
 
-1. Klicke auf **„Beitrag einreichen“**.
-2. Je nach Einstellung wird:
-   - Der Beitrag automatisch mit GPT überarbeitet
-   - Direkt gespeichert, falls keine KI aktiviert wurde
+Mit **Vorschau erstellen** wird der Beitrag vorbereitet, aber noch nicht gespeichert.
+
+Die Vorschau zeigt:
+
+- finalen Titel
+- formatierten Inhalt
+- Textauszug
+- Kategorie
+- Schlagwörter
+- Bilder
+
+Wenn die KI aktiv ist, wird die überarbeitete Version angezeigt.
 
 ---
 
-## 🎉 Schritt 5: Erfolg & Weiterverarbeitung
+## 6. Vorschau überarbeiten
 
-Nach der Einreichung:
+In der Vorschau kann ein Änderungswunsch eingetragen werden.
 
-Eine **Erfolgsmeldung** erscheint mit Link zum Beitrag.
+Beispiele:
+
+```text
+Bitte freundlicher formulieren.
+```
+
+```text
+Bitte kürzer und mit klarerer Einladung am Ende.
+```
+
+Danach wird die Vorschau erneut erstellt. Der finale Beitrag wird erst gespeichert, wenn der Nutzer ihn einreicht.
+
+---
+
+## 7. Beitrag einreichen
+
+Nach Prüfung der Vorschau wird der Beitrag final gespeichert.
 
 ![image](https://github.com/user-attachments/assets/edb72ea4-1c42-4552-8fe2-cf881f187065)
 
-**Wichtig:**
-Der Beitrag hat den Status **`in_verarbeitung`**.
-Ein Redakteur oder Admin muss ihn freischalten indem er diesen öffnet und auf Veröffentlichen klickt.
+Wenn ohne vorherige Vorschau direkt eingereicht wird, zeigt das Plugin eine zusätzliche Warnung. Diese sollte bewusst gelesen werden, weil der Beitrag dann ohne vorherige Plugin-Vorschau gespeichert wird.
+
+Der Beitrag erhält den Status:
+
+```text
+in_verarbeitung
+```
+
+Damit kann ein Admin oder Redakteur den Beitrag prüfen, bearbeiten und später veröffentlichen.
 
 ![image](https://github.com/user-attachments/assets/b1c4f091-1973-47fe-8f15-6be051bd5a06)
-
-Dies hat den Hintergrund, dass bei einer KI-Optimierung Fehler passieren können. Es ist empfehlenswert den Beitrag auf inhaltliche Korrektheit zu überprüfen bevor man diesen veröffentlicht.
 
 Nicht veröffentlichte Beiträge findest du alternativ in deinem WordPress Backend unter: Beiträge > Alle Beiträge > In Verarbeitung
 
@@ -80,39 +131,15 @@ Nicht veröffentlichte Beiträge findest du alternativ in deinem WordPress Backe
 
 ---
 
-## 🛠 Beispiel
+## 8. Nach der Einreichung
 
-### Eingaben
+Nach dem Speichern:
 
-- **Titel:**  
-  `🎉 Rückblick auf unsere Sommerfeier in Frankfurt`
-
-- **Inhalt:**  
-  > Unsere diesjährige Sommerfeier fand am 12. Juli im Hofgut Kronberg bei Frankfurt statt. Das Team wurde mit leckerem Essen, einer Fotobox und Livemusik überrascht. Besonders beliebt war das Cocktail-Tasting am Abend. Danke an alle, die diesen Tag unvergesslich gemacht haben!
-
-- **Stilgruppe:**  
-  `Bericht – locker, unterhaltsam`
-
-- **KI-Hinweis:**  
-  > kein weiterer Hinweis
-
-- **Beitragsbild:**  
-  `sommerfeier-frankfurt.jpg`
-
-- **Textauszug (automatisch generieren aktiviert):**  
-  → GPT erzeugt z. B.:  
-  > Ein Tag voller guter Laune, Musik und kulinarischer Highlights: Unsere Sommerfeier in Frankfurt war ein voller Erfolg!
-
+- erscheint eine Erfolgsmeldung
+- wird eine Benachrichtigungsmail verschickt
+- wird bei KI-Nutzung ein Protokolleintrag angelegt
+- bleibt der Beitrag zunächst unveröffentlicht im Status **in Verarbeitung**
 
 ---
 
-## 📋 Hinweis für Admins
-
-- KI-Aktivitäten werden im **KI-Protokoll** gespeichert.
-- Nur Nutzer mit `beitragseinreichung_admin` dürfen dort Einträge löschen.
-- Der API-Verbindungsstatus kann unter **Einstellungen → KI** überprüft werden.
-
----
-Weiter: [📋 Protokoll & Fehlersuche](Protokoll)
-
-> 🔄 Zurück zur [Startseite des Wikis](Home)
+➡️ **Weiter: [Protokoll & Fehlersuche](Protokoll)**
