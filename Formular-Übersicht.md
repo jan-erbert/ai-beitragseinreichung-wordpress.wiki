@@ -69,4 +69,4 @@ Wenn der Beitrag ohne Vorschau direkt eingereicht wird, weist das Plugin deutlic
 
 ---
 
-➡️ **Weiter: [Einen Beitrag einreichen](Beitrag-einreichen)**
+➡️ **Weiter: [Gute Beiträge schreiben](Gute-Beiträge)**
