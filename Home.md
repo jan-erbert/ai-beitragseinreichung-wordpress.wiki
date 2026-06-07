@@ -25,8 +25,8 @@ Das Plugin hilft dabei, Beiträge im WordPress-Backend strukturiert einzureichen
 
 - [Installation & Einrichtung](Installation)
 - [Formular-Übersicht](Formular-Übersicht)
-- [Einen Beitrag einreichen](Beitrag-einreichen)
 - [Gute Beiträge schreiben](Gute-Beiträge)
+- [Einen Beitrag einreichen](Beitrag-einreichen)
 - [KI-Funktionen](KI-Funktionen)
 - [Einstellungen im Backend](Einstellungen)
 - [Stilgruppen verwalten](Stilgruppen)
@@ -41,9 +41,10 @@ Das Plugin hilft dabei, Beiträge im WordPress-Backend strukturiert einzureichen
 Wenn du das Plugin zum ersten Mal einrichtest, beginne mit:
 
 1. [Installation & Einrichtung](Installation)
-2. [Einstellungen im Backend](Einstellungen)
-3. [Stilgruppen verwalten](Stilgruppen)
+2. [Formular-Übersicht](Formular-Übersicht)
+3. [Gute Beiträge schreiben](Gute-Beiträge)
 4. [Einen Beitrag einreichen](Beitrag-einreichen)
+5. [Einstellungen im Backend](Einstellungen)
 
 ---
 
