@@ -142,4 +142,4 @@ Nach dem Speichern:
 
 ---
 
-➡️ **Weiter: [Protokoll & Fehlersuche](Protokoll)**
+➡️ **Weiter: [KI-Funktionen](KI-Funktionen)**
