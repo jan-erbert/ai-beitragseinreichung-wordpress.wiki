@@ -1,43 +1,89 @@
 # 📋 Protokoll & Fehlersuche
 
-Im Admin-Menü unter **„KI-Protokoll“** findest du:
-
-- 🕓 Zeitpunkt und Autor der letzten KI-Verarbeitung  
-- 📝 Original- und optimierte Texte (inkl. Textauszug, wenn generiert)  
-- 🤖 Verwendetes Modell und Stilgruppe  
-- ⚠️ Fehlermeldungen bei Problemen mit der API (z. B. Timeouts, ungültiger Key)
+Das KI-Protokoll hilft dabei, KI-Optimierungen nachvollziehbar zu prüfen.
 
 ---
 
-## 🛠️ Debug-Hinweise
+## KI-Protokoll
 
-- **API-Key prüfen:** Stelle sicher, dass ein gültiger OpenAI-API-Key hinterlegt ist (unter Einstellungen).
-- **KI-Funktion deaktiviert?** → Bei ungültigem Key wird die KI automatisch deaktiviert.
-- **`WP_DEBUG_LOG` aktivieren:** In der `wp-config.php`  
-  ```php
-  define('WP_DEBUG', true);
-  define('WP_DEBUG_LOG', true);
-  define('WP_DEBUG_DISPLAY', false);
-  ```
-  → Fehler werden in `/wp-content/debug.log` protokolliert.
-- **Fehler bei Stilgruppen oder Feldern?** → Prüfe, ob alle Stilvorgaben korrekt gespeichert wurden (ohne leere Felder).
-- **Formular lädt nicht?** → Browser-Konsole (F12) prüfen, besonders bei JavaScript-Fehlern.
+Im Protokoll werden KI-Verarbeitungen gespeichert, unter anderem:
 
----
+- Zeitpunkt
+- Nutzer
+- Modell
+- Stilgruppe
+- Originaltitel
+- optimierter Titel
+- Originalinhalt
+- optimierter Inhalt
 
-## 🧩 Bekannte Probleme melden
+Die Detailansicht wird als Popup geöffnet und zeigt den optimierten Beitrag als besser lesbare Vorschau. Auf Smartphone-Ansichten wird das Protokoll als Kartenlayout dargestellt.
 
-Wenn du einen Bug entdeckst oder Fragen hast, öffne gerne ein GitHub-Issue:
-
-👉 [Zum Issue-Tracker auf GitHub](https://github.com/jan-erbert/ai-beitragseinreichung/issues)
-
-Bitte schildere dein Problem so genau wie möglich:
-
-- Was hast du gemacht?  
-- Was war das erwartete Ergebnis?  
-- Was ist stattdessen passiert?  
-- (Optional) Screenshots, Logauszüge etc.
+Einträge können von Nutzern mit administrativer Plugin-Berechtigung gelöscht werden. Vor dem Löschen erscheint ein eigener Hinweis-Dialog.
 
 ---
 
-> 🔄 Zurück zur [Startseite des Wikis](Home)
+## Typische Fehlerquellen
+
+### API-Key ungültig
+
+Prüfe:
+
+- Ist ein API-Key gespeichert?
+- Ist `OPENAI_API_KEY` in der `wp-config.php` gesetzt?
+- Ist der Key im OpenAI-Dashboard noch gültig?
+- Ist ein Abrechnungskonto eingerichtet?
+
+### Modell nicht verfügbar
+
+Wenn ein gespeichertes Modell nicht mehr freigeschaltet oder ungültig ist, nutzt das Plugin automatisch das Standardmodell aus `includes/ai/ai-models.php`.
+
+### Vorschau kann nicht erstellt werden
+
+Prüfe:
+
+- Sind Titel und Inhalt ausgefüllt?
+- Ist bei KI-Nutzung eine Stilgruppe gewählt?
+- Ist die API-Verbindung erfolgreich?
+- Gibt die Browser-Konsole JavaScript-Fehler aus?
+
+### KI-Antwort ist zu groß
+
+Sehr lange Texte oder alte Hidden-Felder können zu großen Requests führen. Das Plugin entfernt alte Preview-Daten vor neuen Vorschau-Anfragen. Falls der Fehler trotzdem auftritt, sollte der eingegebene Inhalt gekürzt oder in mehrere Beiträge aufgeteilt werden.
+
+---
+
+## WordPress-Debugging
+
+Für technische Fehlersuche kann in der `wp-config.php` temporär Debug-Logging aktiviert werden:
+
+```php
+define('WP_DEBUG', true);
+define('WP_DEBUG_LOG', true);
+define('WP_DEBUG_DISPLAY', false);
+```
+
+Fehler landen dann in:
+
+```text
+/wp-content/debug.log
+```
+
+---
+
+## Fehler melden
+
+Bitte bei Fehlerberichten angeben:
+
+- Was wurde eingegeben?
+- War KI aktiv?
+- Welche Stilgruppe wurde genutzt?
+- Gab es eine Vorschau?
+- Welche Fehlermeldung wurde angezeigt?
+- Welche Plugin-Version wird genutzt?
+
+Issue-Tracker: [GitHub Issues](https://github.com/jan-erbert/ai-beitragseinreichung/issues)
+
+---
+
+➡️ **Weiter: [Entwicklung & Roadmap](Entwicklung)**
