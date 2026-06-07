@@ -1,16 +1,23 @@
 # 🧠 AI Beitragseinreichung
 
-Willkommen im offiziellen Wiki des WordPress-Plugins **AI Beitragseinreichung**!
+Willkommen im Wiki des WordPress-Plugins **AI Beitragseinreichung**.
 
-Dieses Plugin ermöglicht es registrierten Benutzern, Beiträge über ein benutzerfreundliches Frontend-Formular einzureichen – optional unterstützt durch Künstliche Intelligenz (z. B. OpenAI). Moderation, Stilprüfung und automatische Textverbesserung inklusive!
+Das Plugin hilft dabei, Beiträge im WordPress-Backend strukturiert einzureichen, vor dem Speichern zu prüfen und optional mit KI zu überarbeiten. Es richtet sich an Webseiten, bei denen mehrere berechtigte Nutzer Inhalte vorbereiten, diese aber vor der Veröffentlichung sauber geprüft werden sollen.
 
-## 🔍 Überblick
+---
 
-- Einreichungsformular für Beiträge (Titel, Inhalt, Kategorie, Tags, Bilder etc.)
-- KI-Integration zur automatischen Textverbesserung, Stilprüfung und Vorschautext-Generierung
-- Konfigurierbare Stilgruppen zur Steuerung der Textoptimierung
-- Admin-Bereich mit Einstellungen, Protokollen und Benutzerrechten
-- Gutenberg-kompatibel durch Markdown-Strukturierung
+## 🔍 Was das Plugin macht
+
+- Beiträge im Adminbereich einreichen
+- Titel, Inhalt, Kategorie, Schlagwörter, Beitragsbild und Zusatzbilder erfassen
+- Beiträge vor dem Speichern in einer Vorschau prüfen
+- Texte optional per KI stilistisch verbessern lassen
+- Textauszüge optional manuell oder per KI erstellen
+- Schlagwörter als Kacheln erfassen oder durch die KI vorschlagen lassen
+- Zusatzbilder sauber als Galerie bzw. Slider einfügen
+- Eingereichte Beiträge im Status **in Verarbeitung** speichern
+- Admins oder Redakteure per E-Mail benachrichtigen
+- KI-Optimierungen im Protokoll nachvollziehbar anzeigen
 
 ---
 
@@ -18,15 +25,28 @@ Dieses Plugin ermöglicht es registrierten Benutzern, Beiträge über ein benutz
 
 - [Installation & Einrichtung](Installation)
 - [Formular-Übersicht](Formular-Übersicht)
+- [Einen Beitrag einreichen](Beitrag-einreichen)
+- [Gute Beiträge schreiben](Gute-Beiträge)
 - [KI-Funktionen](KI-Funktionen)
 - [Einstellungen im Backend](Einstellungen)
-- [Benutzerrechte & Rollen](Benutzerrechte)
 - [Stilgruppen verwalten](Stilgruppen)
-- [Einen Beitrag einreichen](Beitrag-einreichen)
+- [Benutzerrechte & Rollen](Benutzerrechte)
 - [Protokoll & Fehlersuche](Protokoll)
 - [Entwicklung & Roadmap](Entwicklung)
+
 ---
 
-➡️ **Weiter: [Installation & Einrichtung](Installation)**
+## 🧭 Empfohlener Einstieg
+
+Wenn du das Plugin zum ersten Mal einrichtest, beginne mit:
+
+1. [Installation & Einrichtung](Installation)
+2. [Einstellungen im Backend](Einstellungen)
+3. [Stilgruppen verwalten](Stilgruppen)
+4. [Einen Beitrag einreichen](Beitrag-einreichen)
+
+---
 
 📌 **GitHub-Repository**: [jan-erbert/ai-beitragseinreichung](https://github.com/jan-erbert/ai-beitragseinreichung)
+
+➡️ **Weiter: [Installation & Einrichtung](Installation)**
