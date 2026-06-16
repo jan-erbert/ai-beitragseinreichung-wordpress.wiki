@@ -65,6 +65,65 @@ Damit lässt sich sicherstellen, dass der Grundstil der Webseite in jeden Beitra
 
 ---
 
+## Import und Export
+
+Stilgruppen können in den Einstellungen als JSON-Datei exportiert und importiert werden.
+
+### Einzelne Stilgruppe exportieren
+
+1. Einstellungen öffnen.
+2. Unter **Stilgruppen verwalten** eine Stilgruppe auswählen.
+3. Im Bearbeiten-Popup auf **Exportieren** klicken.
+
+Der Export enthält Bezeichnung, Stilbeschreibung und Ziel/Hinweis.
+
+### Einzelne Stilgruppe importieren
+
+1. Unter **Stilgruppen verwalten** auf **Stilgruppe importieren** klicken.
+2. Eine passende JSON-Datei auswählen.
+3. Die importierte Stilgruppe wird im Bearbeiten-Popup geöffnet.
+4. Erst mit **Speichern** wird sie wirklich übernommen.
+
+Wenn bereits eine Stilgruppe mit gleicher Bezeichnung existiert, ergänzt das Plugin automatisch einen Zusatz wie `(Import)`.
+
+### Mehrere Stilgruppen importieren
+
+Mehrere Stilgruppen können über eine gemeinsame JSON-Datei importiert werden. In diesem Fall fragt das Plugin nach einer Bestätigung und speichert die ergänzten Stilgruppen anschließend direkt.
+
+### JSON-Format
+
+Einzelne Stilgruppe:
+
+```json
+{
+  "type": "ai-beitragseinreichung-style-group",
+  "version": 1,
+  "data": {
+    "label": "🏃‍♂️Wettkampfergebnis",
+    "stil": "Sprache: Deutsch...",
+    "ziel": "Sportliche Leistungen einheitlich und motivierend präsentieren"
+  }
+}
+```
+
+Mehrere Stilgruppen:
+
+```json
+{
+  "type": "ai-beitragseinreichung-style-groups",
+  "version": 1,
+  "data": [
+    {
+      "label": "🏃‍♂️Wettkampfergebnis",
+      "stil": "Sprache: Deutsch...",
+      "ziel": "Sportliche Leistungen einheitlich und motivierend präsentieren"
+    }
+  ]
+}
+```
+
+---
+
 ## 📄 Anwendung im Formular
 
 Wenn der Benutzer beim Einreichen eines Beitrags die Option **„Texte automatisch verbessern“** aktiviert, erscheint zusätzlich ein Auswahlfeld für Stilgruppen.
