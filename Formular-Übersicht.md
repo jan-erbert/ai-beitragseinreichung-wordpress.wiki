@@ -9,7 +9,7 @@ Das Einreichungsformular befindet sich im WordPress-Backend. Es ist für Nutzer 
 | Feld | Beschreibung |
 |------|--------------|
 | **Titel** | Arbeitstitel des Beitrags. Mit KI wird der Titel stilistisch verbessert, bleibt aber nahe an der Nutzereingabe. |
-| **Inhalt** | Haupttext des Beitrags. Einfache Markdown-Formatierungen wie `**fett**` werden später sauber umgesetzt. |
+| **Inhalt** | Haupttext des Beitrags. Unterstützte Markdown-Formatierungen werden beim Speichern in Gutenberg-Blöcke oder sicheres HTML umgewandelt. |
 | **Textauszug** | Optionaler Kurztext für Übersichten. Kann manuell eingetragen oder per KI erzeugt werden. |
 | **Schlagwörter** | Werden als Kacheln erfasst. Doppelte Schlagwörter werden vermieden. |
 | **Kategorie** | Auswahl aus den vorhandenen WordPress-Kategorien. |
@@ -43,6 +43,25 @@ Dort kann der Nutzer:
 - bei aktivierter KI-Schlagwortoption Schlagwörter durch die KI vorschlagen lassen
 
 Wenn KI-Schlagwörter aktiv sind, werden eigene Schlagwort-Eingaben im KI-Modus gesperrt. Die Schlagwörter werden dann über die Vorschau erzeugt.
+
+Die automatische Generierung kann im Formular für einen einzelnen Beitrag abgewählt werden. Danach lassen sich wieder eigene Schlagwörter eintragen.
+
+---
+
+## Formatierung
+
+Für den Beitragstext werden folgende Markdown-Elemente unterstützt:
+
+- Überschriften von `#` bis `######`
+- Aufzählungen mit `-`, `*`, `•`, `–` oder `—`
+- nummerierte Listen mit `1.` oder `1)`
+- Zitate mit `>`
+- horizontale Trennlinien
+- einfache Tabellen mit Kopfzeile
+- Links und Inline-Code
+- Fett- und Kursivschrift
+
+Markdown-Bilder, Codeblöcke und freie HTML-Ausgabe sind nicht vorgesehen. Im Titel entfernt das Plugin Markdown und HTML automatisch.
 
 ---
 

@@ -1,73 +1,71 @@
 # 🎨 Stilgruppen verwalten
 
-Mit **Stilgruppen** kannst du der KI mitteilen, **wie** Texte optimiert oder umgeschrieben werden sollen. Sie dienen als stilistische Vorgabe für die automatische Textverbesserung – etwa ob der Text eher sachlich, humorvoll oder emotional klingen soll.
+Stilgruppen beschreiben, wie ein Beitrag klingen soll. Sie sind keine Kategorien und ersetzen keine fachliche Prüfung. Sie geben der KI eine klare sprachliche Richtung.
 
 ---
 
-## 🧠 Was ist eine Stilgruppe?
+## Wofür Stilgruppen gedacht sind
 
-Eine Stilgruppe ist eine benutzerdefinierte Sammlung von Eigenschaften, die dem KI-Modell als Prompt übergeben werden, z. B.:
+Mit Stilgruppen lassen sich unterschiedliche Beitragsarten sauber unterscheiden, zum Beispiel:
 
-- Sprachstil (z. B. locker, seriös, emotional)
-- Zielgruppe (z. B. Kinder, Sportbegeisterte, Fachpublikum)
-- Tonalität (z. B. duzend, sachlich, werbend)
+- Einladung
+- Rückblick
+- Vereinsmeldung
+- Ergebnisbericht
+- kurzer Hinweis
+- ausführlicher Bericht
 
-Die Kombination dieser Vorgaben hilft der KI dabei, den Text im gewünschten Stil zu formulieren.
-
----
-
-## ✍️ Beispiel-Stilgruppen
-
-| Stilgruppe       | Beschreibung                                                  |
-|------------------|---------------------------------------------------------------|
-| **„Sachlich“**   | Neutraler, professioneller Ton – ideal für Berichte oder News |
-| **„Humorvoll“**  | Lockerer Stil mit Witz und Charme                              |
-| **„Emotional“**  | Ausdrucksstark und gefühlvoll – z. B. für persönliche Texte    |
-| **„Werbend“**    | Überzeugende Sprache mit Call-to-Action                        |
-| **„Kindgerecht“**| Einfache Sprache, kurze Sätze – geeignet für Kindertexte      |
+Dadurch muss der Nutzer im Formular nicht jedes Mal lange KI-Anweisungen schreiben. Er wählt einfach die passende Stilgruppe aus.
 
 ---
 
-## ⚙️ Verwaltung im Backend
+## Aufbau einer Stilgruppe
 
-Die Stilgruppen kannst du im Admin-Menü unter **„Beitragseinreichung → Einstellungen → Stilgruppen verwalten“** erstellen und bearbeiten.
+Eine Stilgruppe besteht typischerweise aus:
 
-### Jede Stilgruppe besteht aus:
-
-- **Bezeichnung**  
-  Wird im Formular als Auswahlmöglichkeit angezeigt.
-  
-- **Stilbeschreibung**  
-  Dient als Prompt-Bestandteil, der an OpenAI übergeben wird.
-
-- **Ziel (optional)**  
-  Ein kurzer erklärender Hinweis, *wozu* die Stilgruppe gedacht ist (z. B. „Für Informationen innerhalb der Organisation“ oder „Einladungen zu sportlichen Events“).  
-  → Wird im Formular als Tooltip angezeigt, ist aber für die KI-Optimierung unrelevant.
-
-Beispiel einer Stilbeschreibung:
-``` 
-sachlich, informativ, professionell, duzend
-``` 
-
-Diese Beschreibung wird intern automatisch mit dem **Grundstil** kombiniert, falls definiert.
+| Feld | Zweck |
+|------|-------|
+| **Bezeichnung** | Wird im Formular angezeigt. |
+| **Stilbeschreibung** | Wird an die KI übergeben. |
+| **Ziel/Hinweis** | Erklärt im Formular, wofür die Stilgruppe gedacht ist. |
 
 ---
 
-## ➕ Grundstil (optional)
+## Gute Stilbeschreibungen
 
-Im Einstellungsbereich kannst du zusätzlich einen **allgemeinen Grundstil** hinterlegen. Dieser wird an jede Stilgruppe automatisch angehängt. Beispiel:
+Eine gute Stilbeschreibung ist konkret und praxisnah.
 
-- Stilgruppe: `emotional, bildhaft`
-- Grundstil: `freundlich, duzend`
-- ⟶ tatsächlicher Prompt-Stil: `emotional, bildhaft, freundlich, duzend`
+Beispiel:
 
-Damit lässt sich sicherstellen, dass der Grundstil der Webseite in jeden Beitrag zu finden ist.
+```text
+Freundlich, einladend, duzend. Titel kurz halten, optional ein passendes Emoji am Anfang. Wichtige Daten wie Ort, Datum und Uhrzeit hervorheben. Keine Inhalte erfinden.
+```
+
+Weniger hilfreich:
+
+```text
+Mach schöner.
+```
+
+---
+
+## Grundstil
+
+Zusätzlich kann ein globaler Grundstil gepflegt werden. Dieser gilt für alle Stilgruppen und sorgt für eine einheitliche Sprache auf der Webseite.
+
+Beispiel:
+
+```text
+Deutsch, freundlich, verständlich, duzend. Keine Fakten erfinden. Emojis nur passend und sparsam einsetzen.
+```
 
 ---
 
 ## Import und Export
 
 Stilgruppen können in den Einstellungen als JSON-Datei exportiert und importiert werden.
+
+Neue und bestehende Stilgruppen werden in einem Bearbeiten-Popup gepflegt. **Speichern** übernimmt die Stilgruppe und speichert direkt die kompletten Einstellungen; ein zusätzlicher Speichervorgang am Seitenende ist dafür nicht erforderlich.
 
 ### Einzelne Stilgruppe exportieren
 
@@ -124,101 +122,46 @@ Mehrere Stilgruppen:
 
 ---
 
-## 📄 Anwendung im Formular
+## Titel-Regeln
 
-Wenn der Benutzer beim Einreichen eines Beitrags die Option **„Texte automatisch verbessern“** aktiviert, erscheint zusätzlich ein Auswahlfeld für Stilgruppen.
+Der Titel wird von der KI mit verbessert, soll aber nahe an der Nutzereingabe bleiben.
 
-> Die ausgewählte Stilgruppe beeinflusst den Schreibstil des finalen Textes spürbar.
+Wichtig:
+
+- keine Markdown-Zeichen im Titel
+- keine überlangen Titel
+- Emojis sind erlaubt, wenn sie zum Stil passen
+- der Titel soll den Inhalt klar zusammenfassen
+
+---
+
+## Beispiel-Stilgruppen
+
+### Einladung
+
+```text
+Freundlich, motivierend und klar. Der Text soll Lust auf Teilnahme machen. Datum, Uhrzeit, Ort und Anmeldefrist deutlich hervorheben. Keine zusätzlichen Programmpunkte erfinden.
+```
+
+### Rückblick
+
+```text
+Wertschätzend und lebendig. Highlights nennen, aber nur wenn sie im Originaltext enthalten sind. Abschluss positiv formulieren.
+```
+
+### Ergebnisbericht
+
+```text
+Sachlich, sportlich und übersichtlich. Namen, Platzierungen, Zeiten und Orte klar darstellen. Keine Ergebnisse ergänzen, die nicht im Text stehen.
+```
 
 ---
 
-## 🎨 Beispiel-Stilvorgaben: 
+## Entwicklerhinweis
 
-### Standard-Artikel
+Stilgruppen werden in der Option `beitragseinreichung_ki_stilgruppen` gespeichert. Neue Logik rund um Stilgruppen sollte weiterhin über die vorhandene Einstellungsstruktur laufen.
 
-```Stilvorgabe Standard-Artikel
-Sprache: Deutsch
-Ton: Sachlich, freundlich, informativ
-Ziel: Neutraler Beitrag für allgemeine Themen – vielseitig einsetzbar für Infos, Updates, Berichte
-Struktur:
-Titel: Klar, ohne Übertreibung, ggf. mit neutralem Emoji (z. B. 📝 Neuigkeiten aus dem Verein, 📄 Infos zur Mitgliedschaft)
-Einleitung: 1–2 Sätze zur Einführung ins Thema
-Hauptteil: Reine Information – Hintergründe, Fakten, ggf. Zitate oder Zusammenhänge
-Abschluss (optional): Hinweis, Kontakt, Verweis oder kurzer Ausblick
-Formatierung:
-Fett: Namen, Schlüsselbegriffe, wichtige Daten oder Fakten
-Emojis: Optional, dezent (📄 Info, 📝 Bericht, 📌 Hinweis, 📣 Ankündigung)
-Beispiel:
-"📄 Änderung der Trainingszeiten ab Mai
-Ab dem **6. Mai** gelten neue **Trainingszeiten** für die **Jugendmannschaften**. 
-Das Training findet ab dann **dienstags** und **donnerstags** jeweils um **15:30 Uhr** auf der **Sportanlage Rebstock** statt.
-Weitere Infos erhaltet ihr direkt bei Trainerin Julia oder auf unserer Webseite."
-```
-
-### Team-Event
-
-```Stilvorgabe Team-Event
-Sprache: Deutsch
-Ton: Wertschätzend, locker, professionell
-Ziel: Positiven Rückblick geben, Teamgeist fördern, Highlights hervorheben
-Struktur:
-Titel: Kurz, mit Emoji am Anfang
-→ z.B. 🎉 Teamevent in Frankfurt
-Einleitung:
-1–2 Sätze mit Anlass, Ort, Stimmung
-→ Ort und besondere Highlights fett hervorheben
-→ z.B.: Unsere Sommerfeier im Palmengarten Frankfurt war ein voller Erfolg.
-Programmpunkte (optional):
-Stichpunktartige Aufzählung möglicher Highlights:
-🍽️ Grillbuffet
-🎤 Live-Musik
-🏆 Jubiläumsehrung
-Abschluss:
-Positiver, verbindender Satz zum Ende
-→ z.B.: Ein toller Abend, der unser Team noch enger zusammengeschweißt hat! ✨
-Formatierung:
-Fett: Ort, Anlass, Highlights
-Kursiv: Zitate (optional)
-Emojis: sparsam & passend einsetzen
-Prioritäten:
-Titel & Einleitung immer enthalten
-Programmpunkte, falls vorhanden
-Abschluss-Satz wünschenswert
-Keine Inhalte erfinden!
-```
-### Veranstaltung
-
-```
-Sprache: Deutsch
-Ton: Freundlich, einladend, informativ
-Ziel: Über eine bevorstehende oder vergangene Veranstaltung informieren und zum Mitmachen motivieren
-Struktur:
-Titel: Kurz, mit Emoji passend zum Anlass (z. B. 🎪 Sommerfest geplant, 📆 Rückblick auf die Jahresfeier)
-Einleitung: 1–3 Sätze zum Event (Was? Wann? Wo?)
-Hauptteil: Was wurde geboten / wird geboten? Wer war/ist dabei? Highlights?
-Abschluss: Einladung, Dank, Ausblick (z. B. Wir freuen uns auf euer Kommen! 🙌)
-Formatierung:
-Fett: Veranstaltungsname, Datum, Ort, wichtige Programmpunkte
-Emojis: Gezielt zur Auflockerung (🎉 Feier, 📸 Rückblick, 📆 Termin, 👨‍👩‍👧‍👦 Gemeinschaft)
-Beispiel:
-"🎉 Sommerfest am 15. Juni
-Das diesjährige Sommerfest der Mustermann GmbH findet am 15. Juni ab 14 Uhr im englischen Garten statt. 
-Neben Spielen für Groß und Klein gibt es Leckereien vom Grill und einen Rückblick auf die Saison. 
-Wir freuen uns auf euch! 🙌"
-```
-
----
-## 🛠 Entwicklerhinweis
-
-Stilgruppen werden als Option unter `beitragseinreichung_ki_stilgruppen` gespeichert. Sie bestehen aus einem Array von Objekten mit `label` und `stil`.
-
-Beispiel:
-```php
-[
-  ['label' => 'Sachlich', 'stil' => 'neutral, informativ, professionell'],
-  ['label' => 'Humorvoll', 'stil' => 'locker, witzig, unterhaltsam']
-]
-``` 
+Der Import und Export nutzt bewusst ein versioniertes JSON-Format. Dadurch kann das Format später erweitert werden, ohne bestehende Exporte sofort unbrauchbar zu machen.
 
 ---
 

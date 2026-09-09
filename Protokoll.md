@@ -21,6 +21,8 @@ Die Detailansicht wird als Popup geöffnet und zeigt den optimierten Beitrag als
 
 Einträge können von Nutzern mit administrativer Plugin-Berechtigung gelöscht werden. Vor dem Löschen erscheint ein eigener Hinweis-Dialog.
 
+Die maximale Anzahl gespeicherter Einträge wird in den Einstellungen festgelegt. Standard sind **100 Einträge**, möglich sind Werte von **1 bis 500**. Wird die Grenze erreicht oder reduziert, entfernt das Plugin zuerst die ältesten Einträge.
+
 ---
 
 ## Typische Fehlerquellen
@@ -37,6 +39,12 @@ Prüfe:
 ### Modell nicht verfügbar
 
 Wenn ein gespeichertes Modell nicht mehr freigeschaltet oder ungültig ist, nutzt das Plugin automatisch das Standardmodell aus `includes/ai/ai-models.php`.
+
+In Version 1.2.6 ist `gpt-5.6-terra` das Standardmodell.
+
+### Verbindungstest schlägt fehl
+
+Nach dem Speichern der Einstellungen wird die OpenAI-Verbindung automatisch getestet. Schlägt der Test bei aktivierter KI fehl, bleibt die bisherige Einstellung zunächst erhalten. Ein Administrator entscheidet anschließend im Dialog, ob die KI aktiviert bleiben oder deaktiviert werden soll.
 
 ### Vorschau kann nicht erstellt werden
 

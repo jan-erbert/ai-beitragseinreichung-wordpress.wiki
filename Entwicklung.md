@@ -8,7 +8,7 @@ Diese Seite beschreibt den aktuellen Entwicklungsstand und die wichtigsten techn
 
 - Entwickler: Jan Erbert
 - Lizenz: GPLv2 oder neuer
-- Aktueller dokumentierter Stand: 1.2.3
+- Aktueller dokumentierter Stand: 1.2.6
 - Einstiegspunkt: `wp-form.php`
 
 ---
@@ -34,36 +34,59 @@ includes/
 
 Projektlokale PHP-Tools werden über Composer verwaltet.
 
-Wichtige Checks:
+Der vollständige lokale Abschlusscheck lautet:
 
 ```bash
-composer run lint
-composer run phpcs
+composer install
+composer run check
 ```
 
-Automatisch reparierbare PHPCS-Befunde können gezielt mit `composer run phpcbf` korrigiert werden.
+`composer run check` umfasst:
+
+- strikte Prüfung der Composer-Metadaten
+- Sicherheitsprüfung der gesperrten Composer-Abhängigkeiten
+- PHP-Syntaxprüfung
+- projektbezogene PHPCS- und WordPress-Coding-Standards
+- alle lokalen Entwicklungstests
+
+Einzelne Bereiche können mit `composer run lint`, `composer run phpcs` oder `composer run test` geprüft werden. Automatisch reparierbare PHPCS-Befunde können gezielt mit `composer run phpcbf` korrigiert werden.
+
+GitHub Actions führt den vollständigen Check bei Pushes und Pull Requests mit PHP 7.4 und PHP 8.3 aus. Dependabot prüft die Composer-Abhängigkeiten monatlich.
+
+Ein bereinigtes Release-ZIP wird mit folgendem Befehl unter `dist/` erstellt:
+
+```bash
+composer run build:release
+```
 
 ---
 
-## Stand 1.2.3
+## Stand 1.2.6
 
 - Vorschau-Workflow mit Änderungswunsch ist umgesetzt.
 - KI-Schlagwörter und Schlagwort-Kacheln sind integriert.
 - Stilgruppen werden in einem Popup bearbeitet.
+- Stilgruppen können als versioniertes JSON importiert und exportiert werden.
 - Hinweis-Dialoge ersetzen einfache Browser-Popups.
 - Vorschauen werden zusätzlich serverseitig kurzzeitig per Token gespeichert.
 - Versionshinweise und kleine Versionsanzeige sind ergänzt.
 - KI-Protokoll und Benachrichtigungen sind übersichtlicher.
+- OpenAI Responses API und strukturierte Antworten per JSON-Schema sind integriert.
+- Die Modellverwaltung ist zentralisiert; `gpt-5.6-terra` ist das Standardmodell.
+- Markdown wird kontrolliert in Gutenberg-Blöcke umgewandelt, einschließlich einfacher Tabellen.
+- Die Anzahl gespeicherter KI-Protokolle ist zwischen 1 und 500 einstellbar.
+- Serverseitige Pflichtfeldprüfung gilt gemeinsam für Vorschau und direkte Einreichung.
+- Lokale Entwicklungstests, CI-Prüfungen und ein reproduzierbarer Release-Build sind vorhanden.
 
 ---
 
 ## Aktuelle Schwerpunkte
 
 - Formular-JavaScript aus Inline-Blöcken in eigene Admin-Asset-Dateien auslagern
-- Vorschau-Workflow weiter verfeinern
-- KI-Schlagwörter weiter stabilisieren
-- Einstellungen weiter nutzerfreundlicher machen
-- Dokumentation aktuell halten
+- Vorschau- und Post-Erstellung mit weiteren Integrationstests absichern
+- Inline-JavaScript schrittweise in klar abgegrenzte Asset-Dateien auslagern
+- Einstellungen und KI-Schlagwörter anhand realer Nutzung weiter verfeinern
+- Repository-Dokumentation und separates GitHub-Wiki synchron halten
 - Hauptdatei weiter entlasten
 
 ---
@@ -71,9 +94,9 @@ Automatisch reparierbare PHPCS-Befunde können gezielt mit `composer run phpcbf`
 ## Roadmap-Ideen
 
 - Mehrsprachigkeit vorbereiten
-- Weitere Vorschau-Optionen
-- bessere Import-/Export-Möglichkeit für Stilgruppen
-- ausführlichere Tests für Vorschau und Post-Erstellung
+- automatisierte WordPress-Integrationstests für Vorschau und Post-Erstellung
+- weitere barrierearme Bedienverbesserungen für Dialoge und Formulare
+- optional wiederverwendbare Stilgruppen-Vorlagen
 - noch klarere Trennung von Admin-UI und Fachlogik
 
 ---

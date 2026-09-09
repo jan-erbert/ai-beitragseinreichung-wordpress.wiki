@@ -1,82 +1,105 @@
 # 🤖 KI-Funktionen
 
-Das Plugin „AI Beitragseinreichung“ nutzt die OpenAI API, um eingereichte Beiträge automatisch zu verbessern und bei Bedarf stilistisch anzupassen. Dafür ist ein **gültiger OpenAI API-Key** erforderlich.
+Das Plugin kann eingereichte Beiträge mit der OpenAI API stilistisch verbessern. Die KI ist optional und wird nur genutzt, wenn sie in den Einstellungen aktiviert ist und der Nutzer sie im Formular auswählt.
 
 ---
 
-## 🧠 Unterstützte Funktionen
+## Unterstützte KI-Funktionen
 
-- **Automatische Textverbesserung**  
-  Titel und Inhalt werden überarbeitet, um stilistisch besser zur Webseite zu passen (z. B. flüssiger, klarer oder lebendiger formuliert).
+- Titel verbessern, ohne Markdown oder überlange Titel zu erzeugen
+- Beitragstext stilistisch überarbeiten
+- Inhalte strukturieren und unterstützte Markdown-Formatierungen erhalten
+- Textauszug automatisch erstellen
+- Schlagwörter vorschlagen
+- Vorschau überarbeiten, wenn der Nutzer einen Änderungswunsch eingibt
 
-- **Stilgruppenbasierte Optimierung**  
-  Je nach gewähltem Stil (z. B. „freundlich & sachlich“, „sportlich & direkt“) passt sich die Sprache der Zielgruppe an.
-
-- **Automatische Generierung des Textauszugs (Teaser)**  
-  Auf Wunsch erstellt die KI einen 1–2 Sätze langen Auszug als Vorschau für Beitragsübersichten.
-
----
-
-## 🎨 Stilgruppen
-
-Im Admin-Bereich unter **„Stilgruppen verwalten“** können benutzerdefinierte Schreibstile angelegt werden, z. B.:
-
-- **Journalistisch – sachlich & informativ**
-- **Freizeit – locker & duzend**
-- **PR – aktivierend & positiv**
-
-Die Stilbeschreibung wird beim Optimieren automatisch an die KI übergeben.
+Die KI soll keine neuen Fakten erfinden. Sie arbeitet mit dem vorhandenen Inhalt, Stilgruppen und optionalen Hinweisen.
 
 ---
 
-## 🔐 Voraussetzungen: OpenAI API-Key
+## Modellverwaltung
 
-Damit die KI-Funktionen genutzt werden können, ist ein kostenloses Konto bei **[https://platform.openai.com](https://platform.openai.com)** erforderlich. Nach der Registrierung kann dort ein API-Key erzeugt werden.
+Die verfügbaren Modelle werden zentral im Code gepflegt:
 
-### 📝 Voraussetzungen
+```text
+includes/ai/ai-models.php
+```
 
-- Ein OpenAI-Account (kostenlos anlegen)
-- Ein Zahlungsmittel (Kreditkarte oder z. B. Apple Pay) für das Abrechnungskonto
-- Zugang zur API (standardmäßig freigeschaltet)
+Dort können Modelle für die Auswahl im Backend freigeschaltet oder deaktiviert werden. Das Dropdown in den Einstellungen zeigt nur aktivierte Modelle.
 
-### 💰 Typische Kosten
+Wenn ein gespeichertes Modell nicht mehr gültig ist, fällt das Plugin automatisch auf das Standardmodell zurück.
 
-Die Abrechnung erfolgt **pro Zeichen**, nicht pauschal. Für einen typischen Beitrag (Titel + Inhalt + Vorschau) betragen die Kosten mit GPT ca.:
+Standardmodell in Version 1.2.6 ist `gpt-5.6-terra`. Im Dropdown sind derzeit freigeschaltet:
 
-| Modell            | Ø Kosten pro Beitrag | Empfehlung           |
-|-------------------|----------------------|-----------------------|
-| `gpt-4-turbo`     | ca. 1–2 Cent         | **Empfohlen** (schnell & günstig) |
-| `gpt-3.5-turbo`   | unter 1 Cent         | Gut für einfache Texte |
-| `gpt-4`           | ca. 4–8 Cent         | Höchste Qualität, teurer |
+- `gpt-5.6-luna`
+- `gpt-5.6-terra`
+- `gpt-5.6-sol`
+- `gpt-5.4-nano`
+- `gpt-5.4-mini`
+- `gpt-5.4`
+- `gpt-5.5`
 
-> 💡 **Hinweis:** In den Plugin-Einstellungen kannst du wählen, welches Modell verwendet werden soll. Der API-Key wird **nicht öffentlich angezeigt** und kann alternativ auch in der `wp-config.php` gespeichert werden.
-
-> 🔒 Sicherheitshinweis:
-Dein OpenAI API-Key ist sensibel und funktioniert wie ein Passwort. Gib ihn niemals weiter, speichere ihn nicht in Repositories und achte darauf, dass er nicht öffentlich sichtbar ist. Wenn möglich, trage ihn in der wp-config.php ein – das ist sicherer als die Speicherung in der Datenbank.
-
----
-
-## ⚙️ Aktivierung im Formular
-
-Die erweiterten KI-Funktionen werden **nur angezeigt**, wenn:
-
-1. Die Option **„KI aktivieren“** in den Plugin-Einstellungen aktiv ist.
-2. Ein gültiger API-Key vorliegt und erfolgreich getestet wurde.
-3. Der Beitragseinreicher die Checkbox **„Texte automatisch verbessern“** aktiviert.
-
-Weitere Optionen erscheinen dann automatisch:
-- Stilgruppen-Auswahl
-- Hinweisfeld (optional)
-- Checkbox zur automatischen Vorschauerstellung
+Vorbereitete, aber deaktivierte Modelle erscheinen nicht in der Auswahl.
 
 ---
 
-## ⚠️ Hinweise zur Verwendung
+## Aktueller API-Ansatz
 
-- Die KI verändert **nicht den Inhalt**, sondern nur **Stil & Formulierung**.
-- Der Inhalt basiert immer auf dem Originaltext
-- Wenn kein API-Key vorliegt oder die Verbindung fehlschlägt, wird der Beitrag unverändert übernommen.
-- Alle Optimierungen werden im **KI-Protokoll** gespeichert (inkl. Originaltext & überarbeitetem Text).
+Das Plugin nutzt die OpenAI Responses API mit einem strikten JSON-Schema. Dadurch erhält das Plugin Titel, Inhalt, Textauszug und Schlagwörter geordnet zurück, statt diese Werte aus freiem Text zu lesen.
+
+Das macht die Vorschau robuster und reduziert typische Fehler wie:
+
+- Markdown im Titel
+- viel zu lange Titel
+- fehlende Schlagwörter
+- unklare Trennung zwischen Titel und Beitragstext
+
+---
+
+## Stilgruppen
+
+Stilgruppen steuern, wie die KI formulieren soll. Beispiele:
+
+- sachlich und informativ
+- locker und einladend
+- sportlich und aktivierend
+- kurz und prägnant
+
+Die Stilgruppe wird im Formular gewählt, sobald **Texte automatisch verbessern** aktiviert ist.
+
+---
+
+## KI-Schlagwörter
+
+Wenn KI-Schlagwörter aktiviert sind, kann die KI passende Tags vorschlagen.
+
+Dabei können zusätzlich berücksichtigt werden:
+
+- aktuelles Jahr als Standard-Schlagwort
+- häufig verwendete Schlagwörter der Webseite
+- ein bearbeitbarer KI-Pool mit bevorzugten Schreibweisen
+- Hinweise wie „wenn sinnvoll den Ort aufnehmen“
+
+Ziel ist, ähnliche Schreibweisen zu vermeiden und wiederkehrende Schlagwörter konsistenter zu verwenden.
+
+Eigene Hinweise für KI-Schlagwörter werden im Prompt priorisiert. Sie haben Vorrang vor allgemeinen Empfehlungen und bevorzugten vorhandenen Schlagwörtern, dürfen aber keine erfundenen Inhalte erzwingen.
+
+---
+
+## Formatierungen im Beitragstext
+
+Die KI darf Zwischenüberschriften, Listen, nummerierte Listen, Zitate, Trennlinien, Links, Fett- und Kursivschrift sowie einfache Tabellen als Markdown zurückgeben. Das Plugin wandelt diese beim Speichern in Gutenberg-Blöcke oder sicheres HTML um.
+
+Nicht vorgesehen sind Markdown-Bilder, Codeblöcke und freie HTML-Ausgabe. Titel und Textauszüge werden ohne Markdown ausgegeben.
+
+---
+
+## Sicherheit und Grenzen
+
+- Der OpenAI API-Key darf niemals öffentlich geteilt oder in Git gespeichert werden.
+- Inhalte werden nur an die OpenAI API gesendet, wenn die KI-Funktion aktiv genutzt wird.
+- Die KI verbessert Stil und Struktur, ersetzt aber keine fachliche Prüfung.
+- Jeder eingereichte Beitrag sollte vor der Veröffentlichung kontrolliert werden.
 
 ---
 

@@ -16,7 +16,7 @@ Das Plugin hilft dabei, Beiträge im WordPress-Backend strukturiert einzureichen
 - Schlagwörter als Kacheln erfassen oder durch die KI vorschlagen lassen
 - Zusatzbilder sauber als Galerie bzw. Slider einfügen
 - Eingereichte Beiträge im Status **in Verarbeitung** speichern
-- Admins oder Redakteure per E-Mail benachrichtigen
+- frei auswählbare Benutzer und optional den Autor per E-Mail benachrichtigen
 - KI-Optimierungen im Protokoll nachvollziehbar anzeigen
 
 ---

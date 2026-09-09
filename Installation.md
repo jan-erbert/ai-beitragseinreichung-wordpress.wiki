@@ -13,7 +13,7 @@ Diese Seite beschreibt die grundlegende Einrichtung des Plugins **AI Beitragsein
 
 > Hinweis: Die KI-Funktion ist optional. Das Formular, die Vorschau, Kategorien, Schlagwörter, Bilder und Benachrichtigungen funktionieren auch ohne KI.
 
-Aktueller dokumentierter Plugin-Stand: **1.2.3**.
+Aktueller dokumentierter Plugin-Stand: **1.2.6**.
 
 ---
 
@@ -55,7 +55,7 @@ Wenn diese Konstante gesetzt ist, nutzt das Plugin diesen Key bevorzugt. Der Key
 
 ### Variante 2: In den Plugin-Einstellungen
 
-Alternativ kann der API-Key in den Einstellungen gespeichert werden. Beim Speichern wird die Verbindung getestet und der API-Status angezeigt.
+Alternativ kann der API-Key in den Einstellungen gespeichert werden. Beim Speichern wird die Verbindung getestet und der API-Status angezeigt. Schlägt der Test bei aktivierter KI fehl, entscheidet ein Administrator anschließend bewusst, ob die KI aktiviert bleiben oder deaktiviert werden soll.
 
 ---
 

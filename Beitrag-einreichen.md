@@ -23,7 +23,7 @@ Fülle mindestens aus:
 - Titel
 - Inhalt
 - Kategorie
-- Schlagwörter
+- Schlagwörter, sofern sie nicht automatisch durch die KI erzeugt werden
 
 Optional:
 
@@ -47,7 +47,7 @@ So funktioniert es:
 
 Doppelte Schlagwörter werden automatisch vermieden.
 
-Wenn KI-Schlagwörter aktiv sind und die KI-Verbesserung eingeschaltet wird, wandert der Schlagwortbereich in den KI-Kasten. Eigene Eingaben sind dann gesperrt und die KI schlägt die Tags in der Vorschau vor.
+Wenn KI-Schlagwörter aktiv sind und die KI-Verbesserung eingeschaltet wird, wandert der Schlagwortbereich in den KI-Kasten. Eigene Eingaben sind dann gesperrt und die KI schlägt die Tags in der Vorschau vor. Deaktivierst du **Schlagwörter automatisch generieren**, kannst du für diesen Beitrag wieder eigene Schlagwörter eintragen.
 
 ---
 
@@ -114,6 +114,8 @@ Nach Prüfung der Vorschau wird der Beitrag final gespeichert.
 ![image](https://github.com/user-attachments/assets/edb72ea4-1c42-4552-8fe2-cf881f187065)
 
 Wenn ohne vorherige Vorschau direkt eingereicht wird, zeigt das Plugin eine zusätzliche Warnung. Diese sollte bewusst gelesen werden, weil der Beitrag dann ohne vorherige Plugin-Vorschau gespeichert wird.
+
+Bei aktivierter KI weist die Warnung zusätzlich darauf hin, dass KI-Ausgaben Fehler enthalten können. Nach einer bereits geprüften Vorschau wird dieser zusätzliche Hinweis nicht erneut angezeigt.
 
 Der Beitrag erhält den Status:
 
