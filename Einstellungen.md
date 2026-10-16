@@ -30,7 +30,7 @@ Die Einstellungen befinden sich im WordPress-Backend im Bereich **AI Beitragsein
 
 Nach jedem Speichern wird die OpenAI-Verbindung weiterhin automatisch geprüft. Bei einem Fehlschlag wird die KI nicht mehr ungefragt deaktiviert. Administratoren können im anschließenden Dialog zwischen **KI aktiviert lassen** und **KI deaktivieren** wählen.
 
-Standardmodell in Version 1.2.6 ist `gpt-5.6-terra`. Das Modell-Dropdown zeigt ausschließlich die in `includes/ai/ai-models.php` freigeschalteten Modelle.
+Standardmodell ist `gpt-5.6-terra`. Das Modell-Dropdown zeigt ausschließlich die in `includes/ai/ai-models.php` freigeschalteten Modelle.
 
 ---
 
@@ -84,3 +84,21 @@ Die Empfängerauswahl ist so gestaltet, dass sie auch bei vielen Benutzerkonten 
 ---
 
 ➡️ **Weiter: [Stilgruppen verwalten](Stilgruppen)**
+
+## Abschlussmodus und KI-Grenzen
+
+In **Abschluss der Einreichung** wählst du die einzige Hauptaktion: Prüfung oder direkt veröffentlichen. Ein Entwurf bleibt möglich. Direktes Veröffentlichen setzt `publish_posts` voraus. Optional ist beim Veröffentlichen über das Einreichungsformular ein Beitragsbild erforderlich; diese Einstellung ist keine globale Regel für den normalen WordPress-Editor.
+
+Die KI-Grenzen sind einstellbar. Vorgaben: mindestens 30 Wörter, maximal 40.000 Zeichen und 20 Anfragen pro Benutzer innerhalb einer Stunde ab seiner ersten Anfrage. Erneute Überarbeitungen zählen mit. Ein Entwurf ohne Vorschau speichert den Ausgangstext ohne neuen KI-Aufruf.
+
+## Lokaler Symbolpool
+
+Optional aktivieren; standardmäßig ist die Funktion aus. Zwei neutrale Einträge sind vorbereitet. Im aufklappbaren Pool steht jede Zeile für `kennung | lucide-name | Bezeichnung | Verwendung`. Die lokale Namenssuche zeigt eine Vorschau und hilft beim Ergänzen. Unbekannte Lucide-Namen und doppelte Kennungen werden abgelehnt.
+
+In jeder Stilgruppe lassen sich ein Erkennungssymbol und erlaubte KI-Symbole per Checkbox auswählen. Die KI bekommt nur diese Einträge mit Bedeutung und Verwendung. Freies SVG oder externe Symbolbilder werden nicht akzeptiert. Im manuellen Formular fügt die Symbolauswahl beispielsweise `[[symbol:info]]` ein.
+
+## Versandstatus und Wiederholung
+
+Im Beitragseditor zeigt **Beitragseinreichung: Mailversand** den gespeicherten Status pro Empfänger. Eindeutige Fehler werden über WP-Cron nach fünf Minuten erneut versucht, insgesamt höchstens dreimal. Erfolgreiche und unklare, unterbrochene Versuche werden nicht wiederholt. „An Maildienst übergeben“ bestätigt keine Zustellung. Entwürfe lösen keine Benachrichtigung aus. Die gewählte Stilgruppe steht in der Mail.
+
+Bei einem unerwarteten Abbruch bleibt der Zustand bewusst gesperrt oder unklar. Zuerst Beiträge und Mailzustellung prüfen lassen, bevor eine technische Betreuung Sperren zurücksetzt; sonst können Duplikate entstehen.

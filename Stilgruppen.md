@@ -166,3 +166,9 @@ Der Import und Export nutzt bewusst ein versioniertes JSON-Format. Dadurch kann 
 ---
 
 ➡️ **Weiter: [Benutzerrechte & Rollen](Benutzerrechte)**
+
+## Symbole je Stilgruppe
+
+Bei aktiviertem Symbolpool kann jede Stilgruppe ein optionales Erkennungssymbol erhalten. Per Checkbox wird festgelegt, welche Symbole die KI in diesem Stil verwenden darf. Bezeichnung und Verwendung aus dem Pool helfen der KI bei der Auswahl. Eine leere Freigabe bedeutet: keine KI-Symbole für diesen Stil.
+
+Import und Export übernehmen `icon` und `symbols` zusätzlich zu den bisherigen Stilfeldern. Ältere Dateien ohne diese Felder bleiben importierbar. Bei einem Umzug müssen die verwendeten Poolkennungen auch auf der Zielinstallation existieren.

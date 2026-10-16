@@ -105,7 +105,7 @@ composer run build:release
 
 Issues und Pull Requests sind willkommen:
 
-[Zum Repository](https://github.com/jan-erbert/ai-beitragseinreichung)
+[Zum Repository](https://github.com/jan-erbert/ai-beitragseinreichung-wordpress)
 
 ---
 

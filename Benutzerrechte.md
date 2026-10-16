@@ -9,8 +9,10 @@ Das Plugin nutzt eigene WordPress-Capabilities. Dadurch lässt sich genau steuer
 | Capability | Bedeutung |
 |------------|-----------|
 | `beitragseinreichung_submit` | Erlaubt das Öffnen des Formulars und das Einreichen von Beiträgen. |
+| `beitragseinreichung_view_log` | KI-Protokoll lesen. |
+| `beitragseinreichung_delete_log` | Protokolleinträge löschen; zusätzlich ist das Leserecht erforderlich. |
 | `beitragseinreichung_settings` | Erlaubt den Zugriff auf die Plugin-Einstellungen. |
-| `beitragseinreichung_admin` | Erlaubt erweiterte Adminfunktionen, z. B. API-Key-Verwaltung und Protokollpflege. |
+| `beitragseinreichung_admin` | Erlaubt erweiterte Adminfunktionen, z. B. API-Key-Verwaltung. |
 
 ---
 
@@ -23,7 +25,7 @@ Das Plugin nutzt eigene WordPress-Capabilities. Dadurch lässt sich genau steuer
 | Autor | ja | nein | nein |
 | normaler Benutzer | nein | nein | nein |
 
-Bei der Plugin-Aktivierung erhalten Administratoren alle drei Rechte. Redakteure und Autoren erhalten standardmäßig nur `beitragseinreichung_submit`. Die Vergabe kann anschließend an die Anforderungen der Webseite angepasst werden.
+Bei der Aktivierung erhalten Administratoren alle Plugin-Rechte. Redakteure und Autoren erhalten standardmäßig das Einreichungs- und das Protokoll-Leserecht. Das Löschen bleibt getrennt. Beim Upgrade werden bisherige Zugriffe einmalig übernommen; spätere manuelle Rollenänderungen bleiben erhalten. Die Vergabe kann anschließend an die Anforderungen der Webseite angepasst werden.
 
 ---
 
@@ -66,3 +68,5 @@ $role->add_cap('beitragseinreichung_submit');
 ---
 
 ➡️ **Weiter: [Protokoll & Fehlersuche](Protokoll)**
+
+Direktes Veröffentlichen erfordert zusätzlich `publish_posts`. Ohne dieses native WordPress-Recht wird im Veröffentlichungsmodus nur ein Entwurf angeboten.

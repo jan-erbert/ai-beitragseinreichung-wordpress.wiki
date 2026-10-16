@@ -90,7 +90,7 @@ Bitte bei Fehlerberichten angeben:
 - Welche Fehlermeldung wurde angezeigt?
 - Welche Plugin-Version wird genutzt?
 
-Issue-Tracker: [GitHub Issues](https://github.com/jan-erbert/ai-beitragseinreichung/issues)
+Issue-Tracker: [GitHub Issues](https://github.com/jan-erbert/ai-beitragseinreichung-wordpress/issues)
 
 ---
 

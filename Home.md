@@ -15,7 +15,7 @@ Das Plugin hilft dabei, Beiträge im WordPress-Backend strukturiert einzureichen
 - Textauszüge optional manuell oder per KI erstellen
 - Schlagwörter als Kacheln erfassen oder durch die KI vorschlagen lassen
 - Zusatzbilder sauber als Galerie bzw. Slider einfügen
-- Eingereichte Beiträge im Status **in Verarbeitung** speichern
+- Beiträge als Entwurf, zur Prüfung oder mit passender Berechtigung direkt veröffentlicht speichern
 - frei auswählbare Benutzer und optional den Autor per E-Mail benachrichtigen
 - KI-Optimierungen im Protokoll nachvollziehbar anzeigen
 
@@ -48,6 +48,6 @@ Wenn du das Plugin zum ersten Mal einrichtest, beginne mit:
 
 ---
 
-📌 **GitHub-Repository**: [jan-erbert/ai-beitragseinreichung](https://github.com/jan-erbert/ai-beitragseinreichung)
+📌 **GitHub-Repository**: [jan-erbert/ai-beitragseinreichung-wordpress](https://github.com/jan-erbert/ai-beitragseinreichung-wordpress)
 
 ➡️ **Weiter: [Installation & Einrichtung](Installation)**

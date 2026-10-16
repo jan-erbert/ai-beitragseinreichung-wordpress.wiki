@@ -145,3 +145,11 @@ Nach dem Speichern:
 ---
 
 ➡️ **Weiter: [KI-Funktionen](KI-Funktionen)**
+
+## Speichern ab Version 1.3.0
+
+Die Einstellungen legen fest, ob die Hauptaktion zur Prüfung einreicht oder direkt veröffentlicht. Daneben ist ein Entwurf möglich. Veröffentlichung erfordert das native WordPress-Recht `publish_posts` und bei aktivierter Bildpflicht ein Beitragsbild. Eine KI-Vorschau bleibt ohne Bild möglich.
+
+Abgelaufene Vorschauen müssen neu erstellt werden. Wiederholte Speicherung derselben Einreichung erzeugt keinen zweiten Beitrag. Bei Fehlern bleiben Vorschauen bis zum Ablauf verfügbar. Speichere einen Entwurf, wenn du den Ausgangstext ohne erneuten KI-Aufruf sichern möchtest. Ein bereits vorhandener Vorschautext wird dabei übernommen.
+
+Die Benachrichtigung zeigt den tatsächlichen Status und die gewählte Stilgruppe. Der Mailstatus steht im Beitragseditor; Entwürfe werden nicht als neue Einreichung gemeldet.
