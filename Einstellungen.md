@@ -93,9 +93,11 @@ Die KI-Grenzen sind einstellbar. Vorgaben: mindestens 30 Wörter, maximal 40.000
 
 ## Lokaler Symbolpool
 
-Optional aktivieren; standardmäßig ist die Funktion aus. Zwei neutrale Einträge sind vorbereitet. Im aufklappbaren Pool steht jede Zeile für `kennung | lucide-name | Bezeichnung | Verwendung`. Die lokale Namenssuche zeigt eine Vorschau und hilft beim Ergänzen. Unbekannte Lucide-Namen und doppelte Kennungen werden abgelehnt.
+Optional aktivieren; standardmäßig ist die Funktion aus. Zwei neutrale Einträge sind vorbereitet. Über **Symbolpool mit Vorschau verwalten** öffnet sich ein Popup mit Vorschaukacheln. Ein Klick auf eine Kachel zeigt die große Vorschau und die Eingabefelder für Symbolname, Bezeichnung und Verwendung. Über **Neues Symbol** ergänzt du einen Eintrag. Im aufklappbaren Lucide-Katalog kannst du Symbole nach Namen suchen und anhand der Bilder auswählen. Unbekannte Namen und doppelte Kennungen werden abgelehnt.
 
-In jeder Stilgruppe lassen sich ein Erkennungssymbol und erlaubte KI-Symbole per Checkbox auswählen. Die KI bekommt nur diese Einträge mit Bedeutung und Verwendung. Freies SVG oder externe Symbolbilder werden nicht akzeptiert. Im manuellen Formular fügt die Symbolauswahl beispielsweise `[[symbol:info]]` ein.
+Je Symbol stehen vier Freigaben zur Verfügung: **Im manuellen Formular verfügbar**, **Für die KI-Auswahl freigeben**, **Im Text verwendbar** und **Für Zwischenüberschriften verwendbar**. Bestehende Kennungen bleiben fest, damit zugehörige Texte und Stilgruppen weiterpassen. **Symbolpool speichern** speichert auch die übrigen Einstellungen dieser Seite. Abbrechen verwirft nicht gespeicherte Änderungen.
+
+In jeder Stilgruppe lassen sich ein Erkennungssymbol und erlaubte KI-Symbole per Checkbox auswählen. Die globale KI-Freigabe im Pool muss ebenfalls aktiv sein. Die KI bekommt nur diese Einträge mit Bedeutung und Verwendung. Freies SVG oder externe Symbolbilder werden nicht akzeptiert. Im manuellen Formular öffnet **Symbol mit Vorschau auswählen** die bebilderte Auswahl. Ein Klick fügt das gewählte Symbol an der Cursorposition ein. Die Auswahl berücksichtigt, ob es im Text oder in einer Markdown-Zwischenüberschrift verwendet werden darf.
 
 ## Versandstatus und Wiederholung
 
